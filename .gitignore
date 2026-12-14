@@ -8,3 +8,8 @@ dist/
 graphify-out/
 
 .vercel
+
+# Variables de entorno: nunca al repo (los ejemplos sí)
+.env
+.env.*
+!.env.example
